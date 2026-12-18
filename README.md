@@ -57,6 +57,7 @@ Here are some key professionals whose workflow and productivity can be improved 
 |  food_calories_usda  | USDA | https://fdc.nal.usda.gov/ |U.S. Department of Agriculture Food Search for Ingredients and Calories |
 | Supplement Drug Interaction Safety | Truthstack Co | https://api.truthstack.co/api/interactions/check | Truthstack Co |
 | OMOP Medical Vocabulary Lookup | OMOPHub | https://omophub.com/ | OHDSI OMOP vocabularies API (11M+ concepts: SNOMED CT, ICD-10, LOINC, RxNorm) with concept search, mappings and an MCP server for AI agents |
+| Health Vietnam Clinical & Nutrition API / MCP | Health Vietnam | https://healthvietnam.com/en/ai-agent | Zero-auth OpenAPI 3.1 REST API & Remote Streamable HTTP MCP (`https://healthvietnam.com/mcp`) for 8-language medical search, 2-level clinical graph, 13 WHO Asia-Pacific calculators (16 on web), and 5 `SKILL.md` skills |
 
 
 
