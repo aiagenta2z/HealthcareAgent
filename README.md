@@ -59,6 +59,7 @@ Here are some key professionals whose workflow and productivity can be improved 
 | OMOP Medical Vocabulary Lookup | OMOPHub | https://omophub.com/ | OHDSI OMOP vocabularies API (11M+ concepts: SNOMED CT, ICD-10, LOINC, RxNorm) with concept search, mappings and an MCP server for AI agents |
 | Health Vietnam Clinical & Nutrition API / MCP | Health Vietnam | https://healthvietnam.com/en/ai-agent | Zero-auth OpenAPI 3.1 REST API & Remote Streamable HTTP MCP (`https://healthvietnam.com/mcp`) for 8-language medical search, 2-level clinical graph, 13 WHO Asia-Pacific calculators (16 on web), and 5 `SKILL.md` skills |
 | TreatmentsWise MCP | TreatmentsWise.com | https://treatmentswise.com/ | Independent US telehealth comparison (weight loss/GLP-1, ED, TRT/HRT, hair loss) with a free remote MCP server (https://mcp.treatmentswise.com/mcp) for provider reviews, pricing and cancellation terms |
+| Magent Clinical Calculators & Medical Code Lookup API / MCP | Magent | https://magentlab.com/ | Cited clinical calculators (842, including eGFR, CrCl, CHA2DS2-VASc, FIB-4, MELD-Na, BSA) and ICD-10-CM, RxNorm and LOINC code lookup for AI agents via remote Streamable HTTP MCP (https://api.magentlab.com/mcp) and x402 USDC pay-per-call on Base |
 
 
 
